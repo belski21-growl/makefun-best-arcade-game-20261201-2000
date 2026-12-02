@@ -1,7 +1,6 @@
-// MAGNETRON — SCRAP OR DIE
-// Mag is a salvage robot whose magnet pulls scrap into an orbit and flings it at scrapyard machines.
-// 6 waves, 5 enemy types, boss Scrap Titan with 3 attacks and 2 phases.
-// game/ holds the playable static files and screenshots/ holds 4 JPEG screenshots (first by name is the cover).
+// MAGNETRON - SCRAP OR DIE: Mag is a salvage robot whose magnet pulls scrap into an orbit and flings it at scrapyard machines.
+// Six waves, five enemy types, and the boss Scrap Titan, who fights with three attacks across two phases.
+// game/ holds the playable static files; screenshots/ holds 4 JPEG screenshots, the first by name the cover.
 // /output receives game/, screenshots/ and dossier.json.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
@@ -172,4 +171,4 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
   ].join('\n');
 }
 
-console.log('MAGNETRON — SCRAP OR DIE: entrypoint running');
+console.log("MAGNETRON - SCRAP OR DIE entrypoint running: game/, screenshots/ and dossier.json are in place.");
